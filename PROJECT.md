@@ -4,6 +4,7 @@
 
 - Add the satellite icon at `assets/icons/newproject.webp`.
 - Add the background image at `assets/backgrounds/newproject.webp`. The image should be blurred.
+- Take a new screenshot of the portfolio and replace `assets/graphic.png`.
 
 ### index.html
 
@@ -80,8 +81,3 @@
   ```
 
 - In the `@media (pointer: coarse)` block, add `.visual-orbit.newproject` to the `box-shadow: none` list, and `.content .link.newproject` if there's a link button.
-
-### Github
-
-- Take a new screenshot of the portfolio and replace the existing on in the README.md file on Github.
-
